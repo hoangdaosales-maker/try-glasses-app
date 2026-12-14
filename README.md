@@ -1,5 +1,28 @@
 # React + Vite
 
+# TRY GLASSES APP ONLINE
+
+## Live Demo
+
+**Website:** https://try-glasses-app.vercel.app
+
+## Source Code
+
+GitHub Repository: https://github.com/hoangdaosales-maker/try-glasses-app
+
+## Description
+
+A ReactJS application that allows users to try different glasses models online.
+
+## Technologies
+
+- ReactJS
+- JavaScript
+- CSS
+- Vite
+- JSON
+
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:
